@@ -1,0 +1,248 @@
+/* ==========================================================================
+   PALETA DE COLORES, ACCESIBILIDAD Y CONFIGURACIÓN BASE
+   ========================================================================== */
+:root {
+    --bg-principal: #f8fafc;       /* Gris muy claro para descanso visual */
+    --azul-profundo: #1e293b;      /* Color de confianza y profesionalidad */
+    --azul-secundario: #334155;    /* Para subtextos y jerarquías */
+    --dorado-contraste: #d97706;   /* Ámbar/Dorado para enlaces activos, cumple ratio de contraste */
+    --blanco: #ffffff;
+    --texto-oscuro: #0f172a;
+    --borde-suave: #e2e8f0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-principal);
+    color: var(--texto-oscuro);
+    min-height: 100vh;
+}
+
+/* ==========================================================================
+   ESTRUCTURA GRID-AREA (Diseño de Escritorio)
+   ========================================================================== */
+.contenedor-principal {
+    display: grid;
+    grid-template-columns: 240px 1fr; /* Menú lateral fijo, contenido flexible */
+    grid-template-rows: auto 1fr auto; /* Cabecera auto, Contenido estirable, Pie auto */
+    grid-template-areas: 
+        "header header"
+        "nav    main"
+        "footer footer";
+    min-height: 100vh;
+}
+
+/* Asignación de áreas */
+.cabecera { grid-area: header; }
+.menu-lateral { grid-area: nav; }
+.zona-contenido { grid-area: main; }
+.pie-pagina { grid-area: footer; }
+
+/* ==========================================================================
+   ESTILOS DE LOS BLOQUES
+   ========================================================================== */
+
+/* Cabecera (Foto arriba a la derecha) */
+.cabecera {
+    background-color: var(--azul-profundo);
+    color: var(--blanco);
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid var(--dorado-contraste);
+}
+
+.info-personal h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.info-personal h2 {
+    font-size: 1.3rem;
+    color: #94a3b8;
+    font-weight: 400;
+}
+
+.info-personal .tagline {
+    font-size: 0.95rem;
+    margin-top: 8px;
+    font-style: italic;
+    color: #cbd5e1;
+}
+
+.foto-perfil {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid black;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Menú Lateral Izquierdo */
+.menu-lateral {
+    background-color: var(--azul-secundario);
+    padding: 40px 20px;
+}
+
+.menu-lateral ul {
+    list-style: none;
+}
+
+.menu-lateral li {
+    margin-bottom: 15px;
+}
+
+.menu-lateral .enlace-nav {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.menu-lateral .enlace-nav:hover,
+.menu-lateral .enlace-nav.active {
+    background-color: var(--azul-profundo);
+    color: var(--blanco);
+    border-left: 4px solid var(--dorado-contraste);
+    padding-left: 11px; /* Compensa el borde para que no se mueva el texto */
+}
+
+/* Zona Central (Contenido dinámico) */
+.zona-contenido {
+    background-color: var(--blanco);
+    padding: 40px;
+    border-left: 1px solid var(--borde-suave);
+}
+
+.zona-contenido h2 {
+    color: var(--azul-profundo);
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+/* Pie de Página */
+.pie-pagina {
+    background-color: var(--azul-profundo);
+    color: #94a3b8;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    border-top: 1px solid var(--azul-secundario);
+}
+
+.redes-sociales a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.2s ease;
+}
+
+.redes-sociales a:hover {
+    color: var(--dorado-contraste);
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (Adaptabilidad para móviles)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .contenedor-principal {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas: 
+            "header"
+            "nav"
+            "main"
+            "footer";
+    }
+    
+    .cabecera {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .menu-lateral {
+        padding: 15px;
+    }
+
+    .menu-lateral ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .menu-lateral li {
+        margin-bottom: 0;
+    }
+
+    .pie-pagina {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .redes-sociales a {
+        margin: 0 10px;
+    }
+}
+/* ==========================================================================
+   ANIMACIÓN PARA EL CAMBIO DE CONTENIDO DINÁMICO
+   ========================================================================== */
+.fade-in {
+    animation: aparecerContenido 0.5s ease forwards;
+}
+
+@keyframes aparecerContenido {
+    from {
+        opacity: 0;
+        transform: translateY(8px); /* Pequeño efecto de elevación */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Estilos específicos para la sección de formación */
+.lista-formacion {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.lista-formacion li {
+    background-color: var(--bg-principal);
+    margin-bottom: 12px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    border-left: 4px solid var(--azul-secundario);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.lista-formacion li:hover {
+    transform: translateX(5px);
+    border-color: var(--dorado-contraste);
+}
+
+.lista-formacion .año {
+    font-weight: bold;
+    color: var(--dorado-contraste);
+    display: inline-block;
+    min-width: 90px;
+}
