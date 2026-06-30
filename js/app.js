@@ -2,7 +2,7 @@
 const secciones = {
     acerca: `
         <h2>Acerca de mí</h2>
-        <p>Hola, soy BMA. Desarrollador web enfocado en crear soluciones digitales eficientes, accesibles y con un diseño adaptable a cualquier dispositivo.</p>
+        <p>Página web en construcción. Diseño y desarrollo de soluciones web modernas.</p>
     `,
     formacion: `
         <h2>Formación Académica y Certificaciones</h2>
