@@ -50,4 +50,6 @@ document.addEventListener("DOMContentLoaded", () => {
             contenedor.classList.add("fade-in");
         });
     });
+        // Cargar sección inicial
+    cargarSeccion("acerca");
 });
