@@ -16,9 +16,9 @@ const secciones = {
             <li><span class="año">2026</span> Desarrollo de Aplicaciones Web (A falta de FCT)</li>
         </ul>
     `,
-    proyectos: `<h2>Proyectos</h2><p>Espacio destinado a mostrar mis últimos despliegues y repositorios de código.</p>`,
-    opositar: `<h2>Opositar</h2><p>Contenido relacionado con mis metas, constancia y preparación en el ámbito público.</p>`,
-    recursos: `<h2>Recursos</h2><p>Herramientas, documentación y enlaces útiles para el desarrollo web.</p>`
+    proyectos: `<h2>Proyectos</h2><p>Aquí se colgaran los proyectos que he completado.</p>`,
+    opositar: `<h2>Opositar</h2><p>Opositar es un proceso largo y desafiante, aqui subiré mi experiencia, igual le sirge a otros.</p>`,
+    recursos: `<h2>Recursos</h2><p>PDFs, codigo fuente, etc.</p>`
 };
 
 // 2. Control del enrutamiento y eventos
