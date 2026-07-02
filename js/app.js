@@ -2,7 +2,56 @@
 const secciones = {
     acerca: `
         <h2>Acerca de mí</h2>
-        <p>Página web en construcción. Diseño y desarrollo de soluciones web modernas.</p>
+        <p class="profesion-destacada">Desarrollador Web Titulado | Nota Media: 8.0</p>
+        
+        <p>Mi camino en el desarrollo de aplicaciones web es el reflejo de mi **constancia y compromiso**. Tras perseguir la matrícula desde 2018, en 2020 logré iniciar mis estudios en DAW. Compaginar este exigente ciclo con mis obligaciones familiares y mi empleo actual ha hecho que el proceso sea de largo recorrido, pero también me ha dotado de una organización, madurez y disciplina excepcionales.</p>
+        
+        <p>En <strong>2026</strong> he culminado con éxito todas las asignaturas teóricas, logrando un expediente brillante con una <strong>calificación media de 8</strong>. Estoy completamente preparado y motivado para incorporarme a la Formación en Centros de Trabajo (FCT), aportando madurez laboral y un ecosistema técnico muy sólido.</p>
+        
+        <h3 class="subtitulo-tecnologias">Core Técnico y Tecnologías Dominadas</h3>
+        
+        <div class="bloque-tecnologias">
+            <div class="categoria-tech">
+                <h4>Desarrollo y Lenguajes</h4>
+                <div class="grid-tags">
+                    <span class="tag-tech">Java</span>
+                    <span class="tag-tech">PHP</span>
+                    <span class="tag-tech">HTML 5</span>
+                    <span class="tag-tech">CSS 3</span>
+                </div>
+            </div>
+            
+            <div class="categoria-tech">
+                <h4>Estructuración y Consultas XML</h4>
+                <div class="grid-tags">
+                    <span class="tag-tech font-mini">XML / Validadores</span>
+                    <span class="tag-tech">DTD</span>
+                    <span class="tag-tech">XML Schema</span>
+                    <span class="tag-tech">XQuery</span>
+                </div>
+            </div>
+            
+            <div class="categoria-tech">
+                <h4>Bases de Datos</h4>
+                <div class="grid-tags">
+                    <span class="tag-tech">MySQL</span>
+                    <span class="tag-tech">ANSI SQL</span>
+                    <span class="tag-tech">PL/SQL</span>
+                </div>
+            </div>
+            
+            <div class="categoria-tech">
+                <h4>Despliegue y Sistemas</h4>
+                <div class="grid-tags">
+                    <span class="tag-tech">Tomcat</span>
+                    <span class="tag-tech">Apache ANT</span>
+                    <span class="tag-tech">WildFly</span>
+                    <span class="tag-tech">Ubuntu Server</span>
+                    <span class="tag-tech">Windows Server</span>
+                    <span class="tag-tech font-mini">Hardware y Redes</span>
+                </div>
+            </div>
+        </div>
     `,
     formacion: `
         <h2>Formación Académica y Certificaciones</h2>
