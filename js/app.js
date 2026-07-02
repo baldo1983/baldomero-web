@@ -18,7 +18,32 @@ const secciones = {
     `,
     proyectos: `<h2>Proyectos</h2><p>Aquí se colgaran los proyectos que he completado.</p>`,
     opositar: `<h2>Opositar</h2><p>Opositar es un proceso largo y desafiante, aqui subiré mi experiencia, igual le sirge a otros.</p>`,
-    recursos: `<h2>Recursos</h2><p>PDFs, codigo fuente, etc.</p>`
+   recursos: `
+        <h2>Recursos y Material Técnico</h2>
+        <p>En esta sección comparto documentación útil, mi currículum y materiales de estudio técnico orientados a la informática corporativa y del Estado.</p>
+        
+        <div class="contenedor-recursos">
+            <div class="tarjeta-recurso">
+                <div class="info-recurso">
+                    <h3>Currículum Vitae (Formato PDF)</h3>
+                    <p>Historial profesional completo, tecnologías dominadas y proyectos destacados en un solo documento listo para imprimir.</p>
+                </div>
+                <a href="recursos/CV.pdf" download="CV_BMA_DesarrolladorWeb.pdf" class="boton-descarga">
+                    Descargar CV
+                </a>
+            </div>
+
+            <div class="tarjeta-recurso">
+                <div class="info-recurso">
+                    <h3>Temario TAI AGE - Bloque 2 (Informática Básica)</h3>
+                    <p><strong>Tema 1:</strong> Representación y comunicación de la información. Elementos constitutivos, características y funciones de un sistema de información. Arquitectura de ordenadores y componentes internos de equipos microinformáticos.</p>
+                </div>
+                <a href="recursos/BL2Tema1.pdf" download="BL2Tema1.pdf" class="boton-descarga">
+                    Descargar Tema 1
+                </a>
+            </div>
+        </div>
+    `,
 };
 
 // 2. Control del enrutamiento y eventos

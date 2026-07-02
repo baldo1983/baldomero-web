@@ -246,3 +246,68 @@ body {
     display: inline-block;
     min-width: 90px;
 }
+/* ==========================================================================
+   ESTILOS DE LA SECCIÓN DE RECURSOS
+   ========================================================================== */
+.contenedor-recursos {
+    margin-top: 25px;
+}
+
+.tarjeta-recurso {
+    background-color: var(--bg-principal);
+    border-left: 4px solid var(--azul-profundo);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.info-recurso h3 {
+    color: var(--azul-profundo);
+    margin-bottom: 8px;
+    font-size: 1.15rem;
+}
+
+.info-recurso p {
+    color: var(--azul-secundario);
+    font-size: 0.95rem;
+    margin-bottom: 0; /* Anula el margin general de los párrafos */
+}
+
+.boton-descarga {
+    background-color: var(--dorado-contraste);
+    color: var(--blanco);
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.boton-descarga:hover {
+    background-color: #b45309; /* Un tono un pelín más oscuro al pasar el ratón */
+    transform: translateY(-2px);
+    color: var(--blanco); /* Garantiza que el texto siga blanco en hover */
+}
+/* Separación entre tarjetas de recursos */
+.contenedor-recursos .tarjeta-recurso {
+    margin-bottom: 20px;
+}
+/* Ajuste responsive para la tarjeta de recursos en móviles */
+@media (max-width: 600px) {
+    .tarjeta-recurso {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .boton-descarga {
+        width: 100%;
+        text-align: center;
+    }
+}
